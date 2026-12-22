@@ -43,7 +43,7 @@
   "dependencies": {
     "@aws-sdk/client-sqs": "^3.1027.0",
     "amqplib": "^0.10.3",
-    "bullmq": "^3.5.2",
+    "bullmq": "^6.9.0",
     "dotenv": "^16.0.3",
     "winston": "^3.8.2"
   },
